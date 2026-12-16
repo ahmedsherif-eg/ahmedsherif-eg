@@ -2,7 +2,7 @@
 
 # أحمد شريف · Ahmed Sherif
 
-**مونتير فيديو · مصمم موشن جرافيك · مصمم جرافيك**
+**مبرمج · مونتير فيديو · مصمم موشن جرافيك · مصمم جرافيك**
 البحيرة، مصر
 
 ## عني
@@ -97,7 +97,7 @@
 
 # Ahmed Sherif
 
-**Video editor · Motion designer · Graphic designer**
+**Programmer · Video editor · Motion designer · Graphic designer**
 Beheira, Egypt
 
 ## About
