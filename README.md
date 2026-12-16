@@ -31,44 +31,44 @@
 
 ### حملة سوشيال ميديا — ٨ تصميمات
 
-![تصميم ١](images/designs/01-social-01.jpg)
-![تصميم ٢](images/designs/02-social-02.jpg)
-![تصميم ٣](images/designs/03-social-03.jpg)
-![تصميم ٤](images/designs/04-social-04.jpg)
-![تصميم ٥](images/designs/05-social-05.jpg)
-![تصميم ٦](images/designs/06-social-06.jpg)
-![تصميم ٧](images/designs/07-social-07.jpg)
-![تصميم ٨](images/designs/08-social-08.jpg)
+![تصميم ١](images/designs/social-campaign/01-social-01.jpg)
+![تصميم ٢](images/designs/social-campaign/02-social-02.jpg)
+![تصميم ٣](images/designs/social-campaign/03-social-03.jpg)
+![تصميم ٤](images/designs/social-campaign/04-social-04.jpg)
+![تصميم ٥](images/designs/social-campaign/05-social-05.jpg)
+![تصميم ٦](images/designs/social-campaign/06-social-06.jpg)
+![تصميم ٧](images/designs/social-campaign/07-social-07.jpg)
+![تصميم ٨](images/designs/social-campaign/08-social-08.jpg)
 
 ### بوسترات الإطلاق — نسخة إنجليزي
 
-![بوستر ١](images/designs/09-poster-en-01.jpg)
-![بوستر ٢](images/designs/10-poster-en-02.jpg)
-![بوستر ٣](images/designs/11-poster-en-03.jpg)
-![بوستر ٤](images/designs/12-poster-en-04.jpg)
-![بوستر ٥](images/designs/13-poster-en-05.jpg)
-![بوستر ٦](images/designs/14-poster-en-06.jpg)
-![بوستر ٧](images/designs/15-poster-en-07.jpg)
+![بوستر ١](images/designs/posters-en/09-poster-en-01.jpg)
+![بوستر ٢](images/designs/posters-en/10-poster-en-02.jpg)
+![بوستر ٣](images/designs/posters-en/11-poster-en-03.jpg)
+![بوستر ٤](images/designs/posters-en/12-poster-en-04.jpg)
+![بوستر ٥](images/designs/posters-en/13-poster-en-05.jpg)
+![بوستر ٦](images/designs/posters-en/14-poster-en-06.jpg)
+![بوستر ٧](images/designs/posters-en/15-poster-en-07.jpg)
 
 ### بوسترات الإطلاق — نسخة عربي
 
-![بوستر ١](images/designs/16-poster-ar-01.jpg)
-![بوستر ٢](images/designs/17-poster-ar-02.jpg)
-![بوستر ٣](images/designs/18-poster-ar-03.jpg)
-![بوستر ٤](images/designs/19-poster-ar-04.jpg)
-![بوستر ٥](images/designs/20-poster-ar-05.jpg)
-![بوستر ٦](images/designs/21-poster-ar-06.jpg)
-![بوستر ٧](images/designs/22-poster-ar-07.jpg)
+![بوستر ١](images/designs/posters-ar/16-poster-ar-01.jpg)
+![بوستر ٢](images/designs/posters-ar/17-poster-ar-02.jpg)
+![بوستر ٣](images/designs/posters-ar/18-poster-ar-03.jpg)
+![بوستر ٤](images/designs/posters-ar/19-poster-ar-04.jpg)
+![بوستر ٥](images/designs/posters-ar/20-poster-ar-05.jpg)
+![بوستر ٦](images/designs/posters-ar/21-poster-ar-06.jpg)
+![بوستر ٧](images/designs/posters-ar/22-poster-ar-07.jpg)
 
 ### بوستر الآية
 
-![بوستر الآية](images/designs/23-poster-verse.jpg)
+![بوستر الآية](images/designs/poster-verse/23-poster-verse.jpg)
 
 ### إعلانات ثابتة ٤:٥ — طعام · مندوب · سوبر ماركت
 
-![إعلان الطعام](images/designs/24-ad-food.jpg)
-![إعلان المندوب](images/designs/25-ad-rider.jpg)
-![إعلان السوبر ماركت](images/designs/26-ad-groceries.jpg)
+![إعلان الطعام](images/designs/ads-4x5/24-ad-food.jpg)
+![إعلان المندوب](images/designs/ads-4x5/25-ad-rider.jpg)
+![إعلان السوبر ماركت](images/designs/ads-4x5/26-ad-groceries.jpg)
 
 ## أعمال الفيديو
 
