@@ -78,6 +78,7 @@
 - فيلم مشوار — النسخة الإنجليزية (0:32 · 1:1): https://youtu.be/TB3N8-E_2cU
 - فيلم مشوار — النسخة العربية (0:32 · 1:1): https://youtu.be/Q99MlBpll0k
 - إعلان ٣٩ ثانية — النسخة الإنجليزية (0:39 · 9:16): https://youtu.be/I4JczfeadQ0
+- إعلان ٣٩ ثانية — النسخة العربية (0:39 · 9:16): https://youtu.be/nDRq1eSTP7E
 - إعلان ٣٥ ثانية بتعليق صوتي (0:35 · 1:1): https://youtu.be/o_CAKJRyjwY
 - إعلان ١٥ ثانية (0:15 · 9:16): https://youtu.be/RW3SRdyZPns
 - ريل الودجتس (0:23 · 1:1): https://youtu.be/EV8ItVx_i20
